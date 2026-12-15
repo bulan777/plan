@@ -1,0 +1,17 @@
+{
+  "name": "角落生物 IELTS 7.0 · 第一个月",
+  "short_name": "IELTS首月",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#f7f2e9",
+  "description": "角落生物主题雅思备考计划与每日打卡",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
